@@ -1,0 +1,56 @@
+[
+  {
+    "id": "TKT-101",
+    "category": "account_access",
+    "summary": "Password reset requested for employee portal",
+    "details": "User cannot log in after recent password expiry.",
+    "asset_id": null,
+    "priority": "P2",
+    "status": "draft"
+  },
+  {
+    "id": "TKT-102",
+    "category": "account_access",
+    "summary": "MFA lockout on company email",
+    "details": "User got a new phone and lost access to the authenticator app.",
+    "asset_id": null,
+    "priority": "P2",
+    "status": "draft"
+  },
+  {
+    "id": "TKT-103",
+    "category": "device_support",
+    "summary": "Laptop battery draining rapidly",
+    "details": "Battery drops from 100% to 15% within 45 minutes of normal use.",
+    "asset_id": "AST-2041",
+    "priority": "P2",
+    "status": "draft"
+  },
+  {
+    "id": "TKT-104",
+    "category": "device_support",
+    "summary": "External keyboard keys not responding",
+    "details": "Spacebar and Enter keys stopped working intermittently.",
+    "asset_id": "AST-1088",
+    "priority": "P3",
+    "status": "draft"
+  },
+  {
+    "id": "TKT-105",
+    "category": "software_requests",
+    "summary": "Install Figma Desktop license",
+    "details": "Requested for UI mockup reviews; pending manager approval.",
+    "asset_id": "AST-3012",
+    "priority": "P3",
+    "status": "draft"
+  },
+  {
+    "id": "TKT-106",
+    "category": "software_requests",
+    "summary": "Upgrade Notion workspace plan",
+    "details": "Team needs higher file upload limits for documentation.",
+    "asset_id": null,
+    "priority": "P3",
+    "status": "draft"
+  }
+]
